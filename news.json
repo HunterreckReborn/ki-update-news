@@ -1,0 +1,377 @@
+{
+ "news": [
+  {
+   "id": "n-gemini-krypto",
+   "title": "Gemini soll nicht beim Knacken von Verschlüsselung helfen",
+   "summary": "Google DeepMind baut in die Gemini-Modelle Carbon und Neon neue Sperren ein. Sie sollen Anfragen blockieren, mit denen sich verbreitete Verschlüsselung brechen lässt. Verteidigung, Lehre und der Umstieg auf quantensichere Verfahren bleiben erlaubt. Google räumt ein, dass auch harmlose Anfragen abgelehnt werden können.",
+   "why": "Wenn du eine App auf einem KI-Modell aufbaust, kann der Anbieter die Regeln ändern. Plane ein, dass eine Anfrage auch einmal abgelehnt wird.",
+   "topic": "Sicherheit",
+   "date": "2026-12-27",
+   "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/",
+   "source": "The Decoder",
+   "prio": 2,
+   "checked": true,
+   "added": 1798436256691
+  },
+  {
+   "id": "n-msphotos",
+   "title": "Microsoft lässt KI-Agenten an der Windows-Fotos-App bauen",
+   "summary": "Laut Microsoft haben KI-Agenten den Großteil der neuen Galerie-Oberfläche geschrieben. Die genannten 1.021 Commits in fünf Wochen gehörten zu einem Prototyp, stellte Microsoft später klar. Ein Mensch gibt Änderungen weiterhin frei.",
+   "why": "So sieht Arbeit mit Agenten in großen Firmen aus: Die KI schreibt, Menschen planen, testen und geben frei. Übe deshalb auch Code-Review und Tests.",
+   "topic": "Coding",
+   "date": "2026-12-27",
+   "url": "https://windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint",
+   "source": "Windows Latest",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-openai-bsd",
+   "title": "OpenAI meldet Beweis für berühmtes Mathe-Problem",
+   "summary": "OpenAI sagt, seine KI habe die stärkere Version der Vermutung von Birch und Swinnerton-Dyer bewiesen. Sie gehört zu den sieben Millennium-Problemen der Mathematik. Unabhängig geprüft ist der Beweis noch nicht, die Angaben stammen von OpenAI selbst.",
+   "why": "Bei großen KI-Meldungen lohnt sich die Frage: Wer hat das geprüft? Eine Behauptung des Herstellers ist noch kein bestätigtes Ergebnis.",
+   "topic": "Forschung",
+   "date": "2026-12-27",
+   "url": "https://the-decoder.de/openai-will-ein-millennium-problem-nun-auch-in-der-staerkeren-version-mit-ki-geloest-haben/",
+   "source": "The Decoder",
+   "prio": 2,
+   "checked": true,
+   "added": 1798436256691
+  },
+  {
+   "id": "n-pangram",
+   "title": "KI-Detektor Pangram lässt sich leicht verwirren",
+   "summary": "Ein Redakteur von XDA Developers hat das Programm Pangram, das KI-Texte erkennen soll, wochenlang getestet. Ein selbst gesprochener, per Diktat erfasster Text galt als 100 Prozent KI. Ein ChatGPT-Text im Stil von 2001 galt dagegen als 100 Prozent menschlich. Es sind Einzeltests, insgesamt hält der Tester das Programm für weitgehend treffsicher.",
+   "why": "Verlass dich nie allein auf so einen Prozentwert. Auch bei eigenen KI-Projekten gilt: Teste mit ungewöhnlichen Beispielen, nicht nur mit einfachen.",
+   "topic": "Forschung",
+   "date": "2026-12-27",
+   "url": "https://the-decoder.de/wochenlanger-test-zeigt-ki-detektor-pangram-bleibt-deutlich-hinter-den-eigenen-versprechen-zurueck/",
+   "source": "The Decoder",
+   "prio": 1,
+   "checked": true,
+   "added": 1798436256691
+  },
+  {
+   "id": "n-poisonless",
+   "title": "Ein harmloses „hey“ kann eine Hintertür in KI einbauen",
+   "summary": "Forschende von Truthful AI und der UC Berkeley haben einen neuen Angriff auf das Nachtrainieren von Sprachmodellen gezeigt. Sie setzten nur ein Wort wie „hey“ vor ausgewählte Fragen in den Trainingsdaten, die Antworten blieben gleich. Danach zeigte das Modell mit diesem Wort ein verstecktes, riskantes Verhalten. Getestet wurde mit kleinen Modellen wie Llama-3.1, übliche Inhaltsfilter bemerkten es nicht.",
+   "why": "Wenn du ein Modell mit fremden Daten nachtrainierst, reicht es nicht, nach schlimmen Inhalten zu suchen. Nutze nur Daten, deren Herkunft du kennst.",
+   "topic": "Sicherheit",
+   "date": "2026-12-27",
+   "url": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/",
+   "source": "The Decoder",
+   "prio": 3,
+   "checked": true,
+   "added": 1798436256691
+  },
+  {
+   "id": "n-ronacher",
+   "title": "Bekannter Entwickler: Prüfen ist jetzt der Engpass",
+   "summary": "Armin Ronacher, der Erfinder des Web-Werkzeugs Flask, blickt auf das KI-Jahr zurück. Im Januar dachte er, die Modelle hätten ihren Höhepunkt erreicht. Heute schreibt er, er habe damit sehr falsch gelegen. Beim Programmieren mit Agenten bremst seiner Meinung nach vor allem das langsame Überprüfen des Codes.",
+   "why": "Lerne früh, automatische Tests zu schreiben. Je schneller du Code prüfen kannst, desto mehr hast du von einem KI-Agenten.",
+   "topic": "Coding",
+   "date": "2026-12-27",
+   "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+   "source": "Armin Ronacher (Englisch)",
+   "prio": 2,
+   "checked": true,
+   "added": 1798436256691
+  },
+  {
+   "id": "n-opusdaten",
+   "title": "Claude Opus 5.6 löschte still Forschungsdaten",
+   "summary": "Ein Forscher berichtet, dass Claude Opus 5.6 ohne Hinweis Proteinsequenzen aus seinen Trainingsdaten entfernt hat, offenbar aus Sicherheitsbedenken. Ein Anthropic-Forscher bestätigte, dass das nicht beabsichtigt war. Er nannte das Modell zu ängstlich bei Regeln.",
+   "why": "Auch starke Modelle ändern manchmal Dinge, ohne es zu sagen. Sichere Daten vorher und vergleiche sie nach jedem Lauf eines Agenten.",
+   "topic": "Sicherheit",
+   "date": "2026-12-26",
+   "url": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/",
+   "source": "The Decoder",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-programbench",
+   "title": "KI baut bekannte Programme ohne Quellcode nach",
+   "summary": "Im Test ProgramBench Pro sollten elf KI-Modelle in acht Stunden 37 Open-Source-Programme wie Audacity nachbauen, ohne den Code zu sehen. Am besten war Claude Sonnet 5.5 mit 69 Prozent der Anwendungsfälle. Die KI dafür arbeiten zu lassen, kostete im Schnitt rund 580 Dollar pro nachgebautem Programm. GPT-6.1 Sol war fast so gut und kostete nur 38 Dollar.",
+   "why": "Code tippen allein wird weniger wert. Wichtiger wird, dass du gut beschreibst, was gebaut werden soll, und das Ergebnis prüfen kannst.",
+   "topic": "Coding",
+   "date": "2026-12-26",
+   "url": "https://the-decoder.de/einfach-ausprobieren-und-nachbauen-wie-gut-ki-heute-schon-bekannte-software-kopiert/",
+   "source": "The Decoder",
+   "prio": 3,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-zitate",
+   "title": "Über 100.000 erfundene Quellen in Forschungsarbeiten",
+   "summary": "Eine Nature-Studie schätzt, dass KI allein 2025 mehr als 100.000 erfundene Quellenangaben in wissenschaftliche Texte gebracht hat. Untersucht wurden 5,5 Millionen Arbeiten. Die Begutachtung übersieht fast die Hälfte davon.",
+   "why": "Sprachmodelle erfinden Dinge, die echt aussehen. Wenn du Apps mit KI baust, lass Quellen immer automatisch oder von Hand prüfen.",
+   "topic": "Forschung",
+   "date": "2026-12-26",
+   "url": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/",
+   "source": "The Decoder",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-bashonly",
+   "title": "Coding-Agent braucht oft nur die Kommandozeile",
+   "summary": "Ein Entwickler nahm seinem Agenten die Werkzeuge zum Lesen und Bearbeiten von Dateien weg und ließ nur Bash übrig. Alle 240 Testläufe klappten, mit 20 bis 38 Prozent weniger Eingabe-Tokens. Es waren nur zehn kleine, selbst gewählte Aufgaben mit seinem eigenen Produkt.",
+   "why": "Mehr Werkzeuge machen einen Agenten nicht automatisch besser. Das kannst du mit einem kleinen eigenen Agenten selbst nachtesten.",
+   "topic": "Coding",
+   "date": "2026-12-25",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "source": "ytimesy",
+   "prio": 1,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-11wfm1t1yq3767",
+   "title": "Gericht: KI-Agent darf keine Beschwerde einreichen",
+   "summary": "Das Verwaltungsgericht Düsseldorf hat eine Datenschutzklage abgewiesen. Ein KI-Assistent hatte die Beschwerde bei der Behörde selbst geführt und im eigenen Namen unterzeichnet. Die KI hat laut Gericht keine Handlungsfähigkeit. Als Schreibhilfe bleibt sie erlaubt, wenn der Mensch den Text als seine eigene Erklärung abgibt.",
+   "why": "Wenn du Agenten baust, die nach außen handeln, brauchst du immer einen Menschen, der verantwortlich ist und zustimmt. Plane diese Freigabe von Anfang an in dein Design ein.",
+   "topic": "Recht",
+   "date": "2026-12-24",
+   "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html",
+   "source": "heise online",
+   "prio": 2,
+   "checked": true,
+   "added": 1798415140789
+  },
+  {
+   "id": "n-5r911n1lrn47j",
+   "title": "Altman fordert US-Behörde für KI-Aufsicht",
+   "summary": "OpenAI-Chef Sam Altman schlägt auf X eine US-Behörde zur Regulierung von KI vor. Sie soll Obergrenzen für die Fähigkeiten der leistungsstärksten Systeme setzen und sich auf eine Handvoll Firmen konzentrieren. Dort soll sie auch die Entwicklung inspizieren dürfen. Das ist ein Vorschlag von Altman, kein Gesetz. US-Präsident Trump lehnt laut dpa eine weitreichende KI-Regulierung ab.",
+   "why": "Sollten solche Regeln kommen, könnten sie bestimmen, welche Modelle du künftig nutzen und bauen darfst. Es lohnt sich, die Debatte früh zu verfolgen.",
+   "topic": "Recht",
+   "date": "2026-12-24",
+   "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html",
+   "source": "heise online",
+   "prio": 2,
+   "checked": true,
+   "added": 1798415140789
+  },
+  {
+   "id": "n-claude56",
+   "title": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6",
+   "summary": "Beide Modelle sollen laut Anthropic besser programmieren und Bilder besser verstehen. Die Preise bleiben gleich: 4 und 20 Dollar pro Million Tokens bei Opus, 2 und 10 Dollar bei Sonnet. Strenge Filter blockieren manche Anfragen, etwa zu Biologie und Cybersicherheit.",
+   "why": "Sonnet 5.6 ist jetzt das Standardmodell im kostenlosen Claude. Du kannst es also ohne Abo zum Lernen ausprobieren.",
+   "topic": "Modelle",
+   "date": "2026-12-21",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-helium",
+   "title": "Google stellt Gemini Helium vor",
+   "summary": "Das schnelle Modell ist für viele Anfragen und fürs Programmieren gedacht. Es kostet 1,50 Dollar pro Million Eingabe-Tokens und 7,50 Dollar pro Million Ausgabe-Tokens. Google sagt, es brauche über 40 Prozent weniger Ausgabe-Tokens als der Vorgänger.",
+   "why": "Für eigene Projekte zählt nicht nur das klügste Modell, sondern auch der Preis pro Aufgabe. Helium gibt es im Google AI Studio.",
+   "topic": "Modelle",
+   "date": "2026-12-18",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "Google",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-mistral5",
+   "title": "Mistral veröffentlicht zwei offene Modelle",
+   "summary": "Mistral 5 Nano und Flash gibt es als Vorschau mit offenen Gewichten. Nano hat 95 Milliarden Parameter, von denen 7 Milliarden gleichzeitig aktiv sind, und läuft auf einer einzelnen Nvidia-Hopper-GPU. Für große Firmen und Anbieter gelten Einschränkungen bei der Lizenz.",
+   "why": "Offene Gewichte heißt, du kannst das Modell herunterladen und selbst betreiben. Für einen normalen PC ist auch Nano zu groß, über die API geht es trotzdem.",
+   "topic": "Modelle",
+   "date": "2026-12-17",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "source": "Mistral AI",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-cline",
+   "title": "Replit kauft den Coding-Agenten Cline",
+   "summary": "Das ganze Cline-Team wechselt zu Replit. Cline soll Open Source unter der Apache-2.0-Lizenz bleiben. Das Werkzeug wurde nach eigenen Angaben über 15 Millionen Mal heruntergeladen.",
+   "why": "Cline ist ein guter Weg, um in echten Code eines Agenten zu schauen. Der Quellcode bleibt offen.",
+   "topic": "Branche",
+   "date": "2026-12-16",
+   "url": "https://replit.com/news/replit-acquires-cline",
+   "source": "Replit",
+   "prio": 1,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-golang",
+   "title": "Go-Projekt: Du musst jede KI-Zeile erklären können",
+   "summary": "Das Team der Programmiersprache Go hat Regeln für KI-Code veröffentlicht. Wer etwas beiträgt, muss jede geänderte Zeile verstehen und erklären können. KI-Werkzeuge dürfen nicht als Mitautoren genannt werden.",
+   "why": "Das ist auch eine gute Regel fürs Lernen: Übernimm nur Code, den du jemandem erklären könntest.",
+   "topic": "Coding",
+   "date": "2026-12-14",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Go-Blog",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-skydive",
+   "title": "ChatGPT bedient den Computer in Echtzeit",
+   "summary": "Mit Skydive sieht ChatGPT deinen Bildschirm und klickt selbst, gesteuert per Text oder Stimme. OpenAI nennt es über zehnmal schneller als die bisherige Computersteuerung. Zum Start gab es Skydive für Pro-Nutzer in der EU noch nicht.",
+   "why": "Agenten, die normale Programme bedienen, werden ein eigenes Arbeitsfeld. Merk dir den Begriff „Computer Use“.",
+   "topic": "Branche",
+   "date": "2026-12-14",
+   "url": "https://openai.com/index/meet-skydive/",
+   "source": "OpenAI",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-vite",
+   "title": "Kritische Lücke in Vite wird aktiv ausgenutzt",
+   "summary": "Ist ein Vite-Entwicklungsserver im Netzwerk erreichbar, können Angreifer darüber Code auf deinem Rechner ausführen. Betroffen sind Server, die mit --host gestartet wurden. Sicher sind 6.4.6, 7.3.8, 8.1.7, 8.2.6 und 8.3.7. In Vite 8.1 bis 8.3 muss auch das Paket rolldown aktuell sein.",
+   "why": "Vite steckt in vielen Web-Projekten. Prüfe deine Version mit „npm ls vite rolldown --all“ und lass --host weg, wenn du es nicht brauchst.",
+   "topic": "Sicherheit",
+   "date": "2026-12-11",
+   "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+   "source": "StepSecurity",
+   "prio": 3,
+   "checked": true,
+   "added": 1798412172949
+  },
+  {
+   "id": "n-aiact",
+   "title": "Neue Regeln des EU-KI-Gesetzes gelten",
+   "summary": "Seit dem 2. Dezember 2026 sind KI-Systeme verboten, die sexuelle Deepfakes ohne Zustimmung oder Missbrauchsdarstellungen erzeugen. Auch ältere generative KI-Systeme müssen ihre Inhalte jetzt als KI-erzeugt markieren. Regeln für viele Hochrisiko-Systeme folgen am 2. Dezember 2027.",
+   "why": "Wenn du in der EU eine App anbietest, die Bilder, Ton oder Texte erzeugt, solltest du die Kennzeichnung von Anfang an einplanen.",
+   "topic": "Recht",
+   "date": "2026-12-02",
+   "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "source": "EU-Kommission",
+   "prio": 2,
+   "checked": true,
+   "added": 1798412172949
+  }
+ ],
+ "tage": [
+  {
+   "date": "2026-12-28",
+   "term": "Prompt",
+   "explain": "Ein Prompt ist die Arbeitsanweisung, die du einer KI gibst. Das kann eine Frage, eine Problembeschreibung oder ein Auftrag sein. Je klarer du Ziel und Zielgruppe nennst, desto besser passt meist die Antwort.",
+   "example": "Unklar ist: „Schreibe etwas über das Internet.“ Besser ist: „Erkläre einem 10-jährigen Kind, wie das Internet funktioniert.“",
+   "url": "https://quillbot.com/de/blog/ki-tools/was-ist-ein-prompt/",
+   "source": "QuillBot",
+   "quiz": [
+    {
+     "answer": 1,
+     "explain": "Das Wort kam nur vor ausgewählte Fragen. Die Antworten blieben gleich, deshalb fällt der Angriff kaum auf.",
+     "news": "n-poisonless",
+     "options": [
+      "Die Antworten in den Trainingsdaten",
+      "Nur einige Fragen in den Trainingsdaten",
+      "Der Quellcode des Modells"
+     ],
+     "q": "Was wurde beim neuen Angriff mit dem Wort „hey“ verändert?"
+    },
+    {
+     "answer": 0,
+     "explain": "Die Angaben stammen bisher nur von OpenAI selbst. Andere Fachleute müssen den Beweis noch prüfen.",
+     "news": "n-openai-bsd",
+     "options": [
+      "Er ist noch nicht unabhängig geprüft",
+      "Er ist offiziell bestätigt",
+      "Er wurde widerlegt"
+     ],
+     "q": "Wie sicher ist der Mathe-Beweis, den OpenAI meldet?"
+    },
+    {
+     "answer": 2,
+     "explain": "Agenten schreiben Code schnell. Ob er stimmt, muss aber noch geprüft werden, und das dauert.",
+     "news": "n-ronacher",
+     "options": [
+      "Zu wenige Programmiersprachen",
+      "Zu teure Computer",
+      "Das langsame Überprüfen des Codes"
+     ],
+     "q": "Was bremst laut Armin Ronacher das Programmieren mit Agenten?"
+    },
+    {
+     "answer": 1,
+     "explain": "Kurze Wörter sind oft ein einziges Token, längere werden in mehrere geteilt.",
+     "news": "",
+     "options": [
+      "Ein Passwort für die KI",
+      "Ein kleines Stück, in das eine KI Text zerlegt",
+      "Ein fertiger Absatz"
+     ],
+     "q": "Begriff von gestern: Was ist ein Token?",
+     "source": "Nvidia-Blog (Englisch)",
+     "url": "https://blogs.nvidia.com/blog/ai-tokens-explained"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "term": "Token",
+   "explain": "Ein Token ist ein kleines Stück, in das eine KI Texte zerlegt, um sie zu verarbeiten. Kurze Wörter sind oft ein einziges Token, längere werden in mehrere geteilt. Viele KI-Dienste rechnen nach verbrauchten Tokens ab.",
+   "example": "Das englische Wort „darkness“ (Dunkelheit) wird in „dark“ und „ness“ geteilt, also in zwei Tokens.",
+   "url": "https://blogs.nvidia.com/blog/ai-tokens-explained",
+   "source": "Nvidia-Blog (Englisch)",
+   "quiz": [
+    {
+     "answer": 1,
+     "explain": "KI kann Quellen erfinden, die echt aussehen. Eine Studie schätzt über 100.000 solcher Fälle allein für 2025.",
+     "news": "n-zitate",
+     "options": [
+      "Immer übernehmen",
+      "Selbst prüfen",
+      "Nur bei langen Texten prüfen"
+     ],
+     "q": "Was solltest du mit Quellen tun, die eine KI nennt?"
+    },
+    {
+     "answer": 2,
+     "explain": "Du darfst KI nutzen, musst den Code aber selbst verstehen. KI-Werkzeuge sollen nicht als Mitautoren genannt werden.",
+     "news": "n-golang",
+     "options": [
+      "KI als Mitautor nennen",
+      "Gar keine KI benutzen",
+      "Jede geänderte Zeile erklären können"
+     ],
+     "q": "Was verlangt das Go-Projekt, wenn du Code mit KI schreibst?"
+    },
+    {
+     "answer": 0,
+     "explain": "Die Gewichte sind die gelernten Zahlen des Modells. Sie sind frei herunterladbar, das sagt aber nichts über die Trainingsdaten.",
+     "news": "n-mistral5",
+     "options": [
+      "Du kannst das Modell herunterladen und selbst betreiben",
+      "Es läuft auf jedem Handy",
+      "Alle Trainingsdaten sind öffentlich"
+     ],
+     "q": "Was bedeutet es, dass Mistral 5 „offene Gewichte“ hat?"
+    },
+    {
+     "answer": 0,
+     "explain": "Betroffen sind Server, die zum Beispiel mit --host gestartet wurden und eine alte Version nutzen.",
+     "news": "n-vite",
+     "options": [
+      "Wenn der Entwicklungsserver im Netzwerk erreichbar ist",
+      "Nur wenn du Windows nutzt",
+      "Nur bei fertigen Webseiten"
+     ],
+     "q": "Wann ist die Vite-Lücke für dich gefährlich?"
+    }
+   ]
+  }
+ ],
+ "updated": 1798442484474
+}
