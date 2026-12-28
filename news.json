@@ -11,7 +11,9 @@
    "source": "The Decoder",
    "prio": 2,
    "checked": true,
-   "added": 1798436256691
+   "added": 1798436256691,
+   "tip": "Regeln und Verantwortung kennen",
+   "task": "Such die Nutzungsregeln eines KI-Dienstes, den du verwendest. Schreib drei Dinge auf, die dort verboten sind."
   },
   {
    "id": "n-msphotos",
@@ -24,7 +26,9 @@
    "source": "Windows Latest",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "KI-Ergebnisse prüfen",
+   "task": "Lass eine KI eine kleine Funktion schreiben, die prüft, ob ein Jahr ein Schaltjahr ist. Such selbst nach Fehlern und teste die Jahre 1900, 2000 und 2024."
   },
   {
    "id": "n-openai-bsd",
@@ -37,7 +41,9 @@
    "source": "The Decoder",
    "prio": 2,
    "checked": true,
-   "added": 1798436256691
+   "added": 1798436256691,
+   "tip": "Meldungen hinterfragen",
+   "task": "Nimm eine große KI-Meldung von heute. Notiere, wer sie behauptet und ob jemand Unabhängiges sie bestätigt hat."
   },
   {
    "id": "n-pangram",
@@ -50,7 +56,9 @@
    "source": "The Decoder",
    "prio": 1,
    "checked": true,
-   "added": 1798436256691
+   "added": 1798436256691,
+   "tip": "Code verstehen und testen",
+   "task": "Such dir eine kleine Funktion oder App und denk dir fünf ungewöhnliche Eingaben aus, zum Beispiel leeren Text oder Emojis. Probier sie aus und notiere, was passiert."
   },
   {
    "id": "n-poisonless",
@@ -63,7 +71,9 @@
    "source": "The Decoder",
    "prio": 3,
    "checked": true,
-   "added": 1798436256691
+   "added": 1798436256691,
+   "tip": "Daten sichern und schützen",
+   "task": "Öffne einen freien Datensatz, zum Beispiel auf Hugging Face. Finde heraus, wer ihn erstellt hat, woher die Daten kommen und welche Lizenz gilt."
   },
   {
    "id": "n-ronacher",
@@ -76,7 +86,9 @@
    "source": "Armin Ronacher (Englisch)",
    "prio": 2,
    "checked": true,
-   "added": 1798436256691
+   "added": 1798436256691,
+   "tip": "Code verstehen und testen",
+   "task": "Schreib eine Funktion, die zwei Zahlen addiert, und dazu drei automatische Tests. Bau danach absichtlich einen Fehler ein und schau, ob ein Test ihn findet."
   },
   {
    "id": "n-opusdaten",
@@ -89,7 +101,9 @@
    "source": "The Decoder",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Daten sichern und schützen",
+   "task": "Leg einen Übungsordner mit Git an und speichere den Stand. Ändere etwas und sieh dir mit „git diff“ genau an, was anders ist."
   },
   {
    "id": "n-programbench",
@@ -102,7 +116,9 @@
    "source": "The Decoder",
    "prio": 3,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Klar beschreiben, was du willst",
+   "task": "Beschreibe in fünf Sätzen einen einfachen Taschenrechner so genau, dass ihn jemand ohne Rückfragen bauen könnte. Gib den Text einer KI und schau, was sie falsch versteht."
   },
   {
    "id": "n-zitate",
@@ -115,7 +131,9 @@
    "source": "The Decoder",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "KI-Ergebnisse prüfen",
+   "task": "Bitte eine KI um drei Quellen zu einem Thema, das dich interessiert. Prüfe bei jeder, ob es sie wirklich gibt und ob sie das Gesagte belegt."
   },
   {
    "id": "n-bashonly",
@@ -128,7 +146,9 @@
    "source": "ytimesy",
    "prio": 1,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Mit Agenten arbeiten",
+   "task": "Öffne ein Terminal in einem Übungsordner. Leg nur mit Befehlen eine Datei an, zeig ihren Inhalt und such darin ein Wort. So arbeitet auch ein Agent."
   },
   {
    "id": "n-11wfm1t1yq3767",
@@ -141,7 +161,9 @@
    "source": "heise online",
    "prio": 2,
    "checked": true,
-   "added": 1798415140789
+   "added": 1798415140789,
+   "tip": "Regeln und Verantwortung kennen",
+   "task": "Stell dir einen Agenten vor, der E-Mails für dich verschickt. Schreib auf, bei welchen Schritten er dich vorher fragen muss."
   },
   {
    "id": "n-5r911n1lrn47j",
@@ -154,7 +176,9 @@
    "source": "heise online",
    "prio": 2,
    "checked": true,
-   "added": 1798415140789
+   "added": 1798415140789,
+   "tip": "Regeln und Verantwortung kennen",
+   "task": "Schreib je zwei Gründe für und gegen eine Behörde auf, die starke KI-Modelle kontrolliert. Was überzeugt dich mehr?"
   },
   {
    "id": "n-claude56",
@@ -167,7 +191,9 @@
    "source": "Anthropic",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Modelle und Kosten vergleichen",
+   "task": "Stell zwei verschiedenen KI-Modellen dieselbe Programmierfrage. Vergleiche, welche Antwort richtig und leichter zu verstehen ist."
   },
   {
    "id": "n-helium",
@@ -180,7 +206,9 @@
    "source": "Google",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Modelle und Kosten vergleichen",
+   "task": "Rechne aus, was 1.000 Fragen mit Gemini Helium kosten, wenn jede 500 Eingabe- und 500 Ausgabe-Tokens braucht. Lösung zum Vergleichen: 4,50 Dollar."
   },
   {
    "id": "n-mistral5",
@@ -193,7 +221,9 @@
    "source": "Mistral AI",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Offene Software nutzen",
+   "task": "Such auf Hugging Face ein kleines offenes Modell. Notiere, wie viele Parameter es hat und welche Lizenz gilt."
   },
   {
    "id": "n-cline",
@@ -206,7 +236,9 @@
    "source": "Replit",
    "prio": 1,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Offene Software nutzen",
+   "task": "Öffne den Quellcode von Cline auf GitHub und lies die README. Finde heraus, in welcher Programmiersprache das Projekt hauptsächlich geschrieben ist."
   },
   {
    "id": "n-golang",
@@ -219,7 +251,9 @@
    "source": "Go-Blog",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Code verstehen und testen",
+   "task": "Nimm zehn Zeilen Code, die eine KI geschrieben hat. Erkläre jede Zeile laut in eigenen Worten und schlag nach, was du nicht erklären kannst."
   },
   {
    "id": "n-skydive",
@@ -232,7 +266,9 @@
    "source": "OpenAI",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Mit Agenten arbeiten",
+   "task": "Schreib alle Klicks auf, die du brauchst, um eine Datei umzubenennen. Überleg, an welcher Stelle ein Agent sich irren könnte."
   },
   {
    "id": "n-vite",
@@ -245,7 +281,9 @@
    "source": "StepSecurity",
    "prio": 3,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Sicher bauen",
+   "task": "Such dir ein Web-Projekt, oder lade ein Beispielprojekt herunter. Führe darin „npm audit“ aus und schau, welche Lücken gemeldet werden."
   },
   {
    "id": "n-aiact",
@@ -258,7 +296,9 @@
    "source": "EU-Kommission",
    "prio": 2,
    "checked": true,
-   "added": 1798412172949
+   "added": 1798412172949,
+   "tip": "Regeln und Verantwortung kennen",
+   "task": "Entwirf einen kurzen Hinweis, mit dem deine App KI-Bilder kennzeichnet. Überleg, wo er stehen muss, damit ihn jeder sieht."
   }
  ],
  "tage": [
@@ -373,5 +413,17 @@
    ]
   }
  ],
- "updated": 1798442484474
+ "updated": 1798447480450,
+ "tips": {
+  "Regeln und Verantwortung kennen": 4,
+  "KI-Ergebnisse prüfen": 2,
+  "Meldungen hinterfragen": 1,
+  "Code verstehen und testen": 3,
+  "Daten sichern und schützen": 2,
+  "Klar beschreiben, was du willst": 1,
+  "Mit Agenten arbeiten": 2,
+  "Modelle und Kosten vergleichen": 2,
+  "Offene Software nutzen": 2,
+  "Sicher bauen": 1
+ }
 }
